@@ -4370,30 +4370,15 @@
   },
   "homeTeasers": [
     {
-      "headline": "Our new registration site is live!",
-      "content": "Register for classes, buy packages, book private lessons and sign up for workshops at **[register.philadelphiatangoschool.com](https://register.philadelphiatangoschool.com/)**.\n\nAlready a student? Your class cards, lesson packages, monthly pass and account credit have moved over. Log in with the email you've always used with us, sign the liability release, and check that everything looks right.\n\nQuestions? [help@philadelphiatangoschool.com](mailto:help@philadelphiatangoschool.com)",
-      "videoUrl": "",
-      "linkText": "Read more →",
-      "link": "new-registration-site",
-      "imageMaxWidth": 260,
-      "image": {
-        "url": "/images/Tango-Logo-01.jpg",
-        "localPath": "/images/Tango-Logo-01.jpg",
-        "title": "Philadelphia Argentine Tango School logo",
-        "width": 1994,
-        "height": 2312
-      }
-    },
-    {
-      "headline": "Beginner Intensive",
-      "content": "### Saturday, December 5 & Sunday, December 6\nThe Beginner Intensive covers the basics of tango vocabulary, structure, technique and lead-and-follow improvisation. We change partners after every song, so there's no need to bring a partner. Open to students with no previous tango experience (or anyone wanting to review the basics).\n\n**Schedule:**\nSaturday, December 5, 2-4 pm\nSunday, December 6, 2-4 pm\n\nTaught by [Meredith Klein](/meredith.html) & [Ignacio Ondartz](/ignacio-ondartz.html)\n\n**Cost:** $80/both days | $50/single day\n\n### [REGISTER NOW](https://register.philadelphiatangoschool.com/)",
+      "headline": "Milonga Qilombo: Celebrating Karen Johnson's Birthday!",
+      "content": "### Saturday, December 19\nJoin us for the last Milonga Qilombo of 2026 — a holiday milonga celebrating Karen Johnson's birthday! Please note the special date: this month we're on the 3rd Saturday. Many thanks to Filippa for making the date possible.\n\n__8:30–9:30 pm:__ All-Levels Pre-Milonga Workshop with Karen Johnson & Phi Lee Lam\n__9:30 pm–2 am:__ Milonga Qilombo, featuring the PATS debut of DJ Cat Munroe\n\n**Pricing in advance (by 12/18 at 11:59 pm):**\nWorkshop + Milonga: $40\nWorkshop only: $25\nMilonga only: $25\n\n### [REGISTER NOW](https://register.philadelphiatangoschool.com/workshops/last-milonga-qilombo-of-2026)\n\n**At the door:**\nWorkshop + Milonga: $45\nWorkshop only: $30\nMilonga only: $30",
       "videoUrl": "",
       "linkText": "",
       "link": "",
       "image": {
-        "url": "/newsletter-images/beginners_10_publicacion.png",
-        "localPath": "/newsletter-images/beginners_10_publicacion.png",
-        "title": "beginners_10_publicacion",
+        "url": "/newsletter-images/QUILOMBO_12_publication.jpg",
+        "localPath": "/newsletter-images/QUILOMBO_12_publication.jpg",
+        "title": "QUILOMBO_12_publication",
         "width": 1080,
         "height": 1350
       }
@@ -4441,13 +4426,6 @@
       "title": "replace-beginners_head",
       "width": 1920,
       "height": 1005
-    },
-    {
-      "url": "/newsletter-images/beginners_10_head_2.jpg",
-      "localPath": "/newsletter-images/beginners_10_head_2.jpg",
-      "title": "beginners_10_head_2",
-      "width": 1640,
-      "height": 624
     },
     {
       "url": "https://res.cloudinary.com/philly-tango/image/upload/f_auto,q_auto/v1582046515/cwnl21v2oyvsrmqvcwdb.jpg",
