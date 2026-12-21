@@ -24,7 +24,7 @@ When removing a past event, remove its teaser from every page above **and** its 
 
 ## Registration links
 
-All registration links point to `https://register.philadelphiatangoschool.com/` (the REGISTER button on every page, plus links in text). The old Cowtinker system (`philadelphiatangoschool.cowtinker.com`) is retired — never link to it.
+All registration links point to `https://register.philadelphiatangoschool.com/` (the REGISTER button on every page, plus links in text). A registration link written as its own heading line (`### [REGISTER NOW](https://register.philadelphiatangoschool.com/...)`) automatically shows as the small red button (CSS in `css/main.css`); use that form for every standalone register link so they all match. The registration site can't be embedded in a page (it blocks iframes). The old Cowtinker system (`philadelphiatangoschool.cowtinker.com`) is retired — never link to it.
 
 ## Hosting and deploys
 
