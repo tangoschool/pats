@@ -689,9 +689,9 @@ h4 a[href*="register.philadelphiatangoschool.com"] {
   display: inline-block;
   background-color: var(--color-primary);
   color: white;
-  padding: 10px 24px;
+  padding: 6px 16px;
   border-radius: 4px;
-  font-size: 1.1rem;
+  font-size: 0.95rem;
   font-weight: 500;
   line-height: 1.4;
   letter-spacing: 0.02em;
