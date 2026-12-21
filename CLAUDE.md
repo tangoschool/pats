@@ -30,4 +30,5 @@ All registration links point to `https://register.philadelphiatangoschool.com/` 
 
 - The site is hosted on **GitHub Pages** (workflow: `.github/workflows/static.yml`, publishes `website/`), behind Cloudflare.
 - GitHub Pages only serves static files — nothing can run on the server (no payment processing, no form handling). The old `checkout.html` Stripe page and its Netlify function were deleted on 2026-12-07; old links to it now point to the registration site.
+- **After any change to `css/main.css`, bump its version tag** on every page (`href="/css/main.css?v=YYYYMMDD"`, in all HTML files under `website/`). Browsers keep the old stylesheet for up to 30 minutes otherwise, so the change looks like it didn't work.
 - If a deploy fails with "No artifacts named github-pages were found", it's a temporary GitHub glitch: re-run it (`gh run rerun <id>`).
