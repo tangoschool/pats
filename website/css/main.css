@@ -680,6 +680,33 @@ a:hover {
   opacity: 1;
 }
 
+/* Registration links written as a heading ("### [REGISTER NOW](https://register...)")
+   show as the same red button on every page and teaser. Links to the
+   registration site inside ordinary sentences stay plain text links. */
+h2 a[href*="register.philadelphiatangoschool.com"],
+h3 a[href*="register.philadelphiatangoschool.com"],
+h4 a[href*="register.philadelphiatangoschool.com"] {
+  display: inline-block;
+  background-color: var(--color-primary);
+  color: white;
+  padding: 10px 24px;
+  border-radius: 4px;
+  font-size: 1.1rem;
+  font-weight: 500;
+  line-height: 1.4;
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+  text-decoration: none;
+  transition: background-color 0.3s ease;
+}
+
+h2 a[href*="register.philadelphiatangoschool.com"]:hover,
+h3 a[href*="register.philadelphiatangoschool.com"]:hover,
+h4 a[href*="register.philadelphiatangoschool.com"]:hover {
+  background-color: #8d0e12;
+  opacity: 1;
+}
+
 /* Teaser image positioning */
 .teaser.image-left .teaser__image {
   order: 0;
