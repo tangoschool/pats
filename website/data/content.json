@@ -79,6 +79,10 @@
       "link": "https://register.philadelphiatangoschool.com/"
     },
     {
+      "linkName": "Gift Cards",
+      "link": "https://register.philadelphiatangoschool.com/gift-cards"
+    },
+    {
       "linkName": "Special Events",
       "link": "",
       "children": [
@@ -4373,6 +4377,21 @@
     }
   },
   "homeTeasers": [
+    {
+      "headline": "Give the Gift of Tango",
+      "anchorId": "gift-cards",
+      "content": "**Consider giving tango this Holiday Season!** The best gifts aren't things. Give someone you love the chance to discover tango and the connection and joy it can bring to their life.\n\nWith our [new registration system](https://register.philadelphiatangoschool.com/gift-cards), you can purchase a gift card in any amount, and:\n\n1) Receive a customized gift certificate to download immediately, or\n2) Have a gift certificate sent to your giftee on the day of your choosing\n\n### [BUY A GIFT CARD](https://register.philadelphiatangoschool.com/gift-cards)",
+      "videoUrl": "",
+      "linkText": "",
+      "link": "",
+      "image": {
+        "url": "/newsletter-images/gift-card-sample-email.jpg",
+        "localPath": "/newsletter-images/gift-card-sample-email.jpg",
+        "title": "gift-card-sample-email",
+        "width": 1000,
+        "height": 448
+      }
+    },
     {
       "headline": "Last Week of Tango for 2026",
       "content": "Thanks to all who came out for Milonga Qilombo this past Saturday.  It was a glorious way to start closing out the year.\n\nPATS remains open on our regular schedule through Wednesday, December 23.  Please join us for:\n\n### Monday, December 21\n*In-studio & on zoom*\n__7–8 pm:__ Tango Technique - Meredith\n__8–9:30 pm:__ Partners-Only Advanced Tango - Ignacio & Meredith\n\n### Wednesday, December 23\n__7–8 pm:__ Beginner Tango - Meredith & Jennine. Free for anyone 30 and under\n__8–9 pm:__ Intermediate Tango - Ignacio & Meredith\n__9 pm–midnight:__ Palermo Fishtown Milonga, with DJ Olesya Kershaw\n\n### [REGISTER NOW](https://register.philadelphiatangoschool.com/)\n\nAfter that, we'll be closed through the holidays, re-opening on Monday, January 4.\n\nHave a healthy, happy and beautiful Holiday Season and New Year.  Thank you for being part of the tango community!\n\nMeredith",
