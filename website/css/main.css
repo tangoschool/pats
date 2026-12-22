@@ -665,6 +665,18 @@ a:hover {
   line-height: 1.6;
 }
 
+/* No extra space after a teaser's last line (often a button heading), so the
+   gap below each teaser matches the gap above the divider line. The 20px
+   above stays only when a "Learn More" style link follows the text. */
+.teaser__content .content:last-child {
+  margin-bottom: 0;
+}
+
+.teaser__content .content > :last-child {
+  margin-bottom: 0;
+  padding-bottom: 0;
+}
+
 .teaser__content .cta {
   display: inline-block;
   background-color: var(--color-primary);
