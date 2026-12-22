@@ -692,6 +692,25 @@ a:hover {
   opacity: 1;
 }
 
+/* Never two buttons in a row: when the teaser text already has a red
+   button (a "### [REGISTER NOW](https://register...)" heading), the teaser's
+   own link ("Learn more...", "Beginner Track Details") shows as a plain
+   text link instead of a second button. */
+.teaser__content .content:has(:is(h2, h3, h4) a[href*="register.philadelphiatangoschool.com"]) + .cta {
+  display: inline;
+  background-color: transparent;
+  color: var(--color-primary);
+  padding: 0;
+  border-radius: 0;
+  font-weight: 500;
+  text-decoration: underline;
+}
+
+.teaser__content .content:has(:is(h2, h3, h4) a[href*="register.philadelphiatangoschool.com"]) + .cta:hover {
+  background-color: transparent;
+  opacity: 0.8;
+}
+
 /* Registration links written as a heading ("### [REGISTER NOW](https://register...)")
    show as the same red button on every page and teaser. Links to the
    registration site inside ordinary sentences stay plain text links. */

@@ -24,7 +24,9 @@ When removing a past event, remove its teaser from every page above **and** its 
 
 ## Registration links
 
-All registration links point to `https://register.philadelphiatangoschool.com/` (the REGISTER button on every page, plus links in text). A registration link written as its own heading line (`### [REGISTER NOW](https://register.philadelphiatangoschool.com/...)`) automatically shows as the small red button (CSS in `css/main.css`); use that form for every standalone register link so they all match. The registration site can't be embedded in a page (it blocks iframes). The old Cowtinker system (`philadelphiatangoschool.cowtinker.com`) is retired — never link to it.
+All registration links point to `https://register.philadelphiatangoschool.com/` (the REGISTER button on every page, plus links in text). A registration link written as its own heading line (`### [REGISTER NOW](https://register.philadelphiatangoschool.com/...)`) automatically shows as the small red button (CSS in `css/main.css`); use that form for every standalone register link so they all match.
+
+**Never two buttons in a row.** A teaser gets at most one red button. If its text already has a button heading (e.g. `### [REGISTER NOW](...)`), its `link`/`linkText` ("Learn more...", "Beginner Track Details") automatically shows as a plain text link instead of a second button (CSS in `css/main.css`, `.content:has(...) + .cta`). When writing teaser text, don't put two button headings back to back either: make the second one an ordinary text link. The registration site can't be embedded in a page (it blocks iframes). The old Cowtinker system (`philadelphiatangoschool.cowtinker.com`) is retired — never link to it.
 
 ## Hosting and deploys
 
