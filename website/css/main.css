@@ -578,9 +578,22 @@ a:hover {
   margin: 0 auto;
 }
 
+/* The gap between the home intro and the divider line above the first
+   teaser matches the gap on both sides of every other divider (40px). */
+.home-intro + .teasers-section {
+  padding-top: 0;
+}
+
 @media (max-width: 768px) {
   .home-intro h1 {
     font-size: 1.6rem;
+  }
+}
+
+@media (max-width: 900px) {
+  /* Phones: same 20px as the other divider gaps. */
+  .home-intro + .teasers-section .teasers--after-text > .teaser:first-child {
+    margin-top: 20px;
   }
 }
 
